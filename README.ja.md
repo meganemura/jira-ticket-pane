@@ -2,10 +2,9 @@
 
 [English](README.md)
 
-Claude Code の plugin（mod）である。
-`/jira DEMO-1` は、セッションにすでに接続している MCP server から Jira の issue を 1 件取得し、transcript の横の pane に描く。
-取得は plugin の中で実行する。
-model のターンの一部として実行することはない。
+jira-ticket-pane は Claude Code のプラグイン（mod）である。
+`/jira DEMO-1` は、セッションに接続済みの MCP サーバーから Jira の課題を 1 件取得し、会話履歴の横のペインに表示する。
+課題の取得はプラグイン内で行うため、モデルのターンを使わない。
 pane のボタンを押すと、issue の文字が次のプロンプトに context として付く。
 
 ## 必要なもの
